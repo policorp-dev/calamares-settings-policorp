@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=Install Policorp
+GenericName=Calamares Installer
+Exec=sudo -E calamares -D6
+Comment=Calamares — Installer for Policorp Live
+Keywords=calamares;system;install;policorp;installer
+Icon=install-debian
+Terminal=false
+Categories=Qt;System;
+StartupWMClass=calamares
+StartupNotify=True
