@@ -1,5 +1,5 @@
 ---
-componentName: debian
+componentName: policorp
 
 windowExpanding:    fullscreen
 
@@ -11,8 +11,8 @@ strings:
     versionedName:       Policorp
     shortVersionedName:  Policorp
     bootloaderEntryName: Policorp
-    productUrl:          https://lubuntu.me/
-    supportUrl:          https://lubuntu.me/links/
+    productUrl:          https://www.policorp.com.br
+    supportUrl:          https://www.policorp.com.br
 
 images:
     productLogo:         "logo.png"
