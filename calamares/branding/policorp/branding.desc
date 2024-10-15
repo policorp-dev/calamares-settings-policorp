@@ -1,18 +1,18 @@
 ---
-componentName: debian
+componentName: policorp
 
 windowExpanding:    fullscreen
 
 strings:
     productName:         Policorp
     shortProductName:    Policorp
-    version:             22.04
-    shortVersion:        jammy
+    version:             12
+    shortVersion:        Policorp
     versionedName:       Policorp
     shortVersionedName:  Policorp
     bootloaderEntryName: Policorp
-    productUrl:          https://lubuntu.me/
-    supportUrl:          https://lubuntu.me/links/
+    productUrl:          https://www.policorp.com.br
+    supportUrl:          https://www.policorp.com.br
 
 images:
     productLogo:         "logo.png"
