@@ -1,0 +1,12 @@
+#!/bin/bash
+
+CHROOT=$(mount | grep proc | grep calamares | awk '{print $3}' | sed -e "s#/proc##g")
+
+echo "Running post-install..."
+
+#permissao necessaria para o policorp-welcome
+chmod 777 $CHROOT/opt
+
+chroot $CHROOT  dpkg -i /var/local/grub-efi-amd64-signed_1+2.06.Policorp+13+deb12u1_amd64.deb
+chroot $CHROOT 	dpkg -i /var/local/shim-signed_1.Policorp.40-1+15.7-1_amd64.deb
+chroot $CHROOT  dpkg -i /var/local/shim-signed-common_1.Policorp.40-1+15.7-1_all.deb 
