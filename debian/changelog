@@ -1,3 +1,9 @@
+calamares-settings-policorp (12.Polcorp-2) stable; urgency=medium
+
+  * Atualizado slide
+
+ -- Edson Juliano Drosdeck <Edson@policorp.com.br>  Thu, 14 Nov 2024 12:45:52 -0300
+
 calamares-settings-policorp (12.Polcorp-1) stable; urgency=medium
 
   * First version in Policorp
