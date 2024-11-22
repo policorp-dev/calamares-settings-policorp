@@ -116,4 +116,70 @@ Presentation
             source: "Help.png"
         }
     }
+    Slide {
+        Image {
+            anchors.centerIn: parent
+            id: image9
+            x: 0
+            y: 0
+            width: 810
+            height: 485
+            fillMode: Image.PreserveAspectFit
+            smooth: true
+            source: "Media2.png"
+        }
+    }
+Slide {
+        Image {
+            anchors.centerIn: parent
+            id: image10
+            x: 0
+            y: 0
+            width: 810
+            height: 485
+            fillMode: Image.PreserveAspectFit
+            smooth: true
+            source: "Media3.png"
+        }
+    }
+Slide {
+        Image {
+            anchors.centerIn: parent
+            id: image11
+            x: 0
+            y: 0
+            width: 810
+            height: 485
+            fillMode: Image.PreserveAspectFit
+            smooth: true
+            source: "Media4.png"
+        }
+    }
+Slide {
+        Image {
+            anchors.centerIn: parent
+            id: image12
+            x: 0
+            y: 0
+            width: 810
+            height: 485
+            fillMode: Image.PreserveAspectFit
+            smooth: true
+            source: "Media5.png"
+        }
+    }
+Slide {
+        Image {
+            anchors.centerIn: parent
+            id: image13
+            x: 0
+            y: 0
+            width: 810
+            height: 485
+            fillMode: Image.PreserveAspectFit
+            smooth: true
+            source: "Media6.png"
+        }
+    }
+
 }
