@@ -4,14 +4,14 @@
 #
 
 CHROOT=$(mount | grep proc | grep calamares | awk '{print $3}' | sed -e "s#/proc##g")
-RELEASE="bookworm"
+RELEASE="trixie"
 
 cat << EOF > $CHROOT/etc/apt/sources.list
-deb http://deb.debian.org/debian/ bookworm main
+deb http://deb.debian.org/debian/ trixie main
 EOF
 
 cat << EOF > $CHROOT/etc/apt/sources.list.d/oem.list
-deb [signed-by=/etc/apt/keyrings/oem-repo-public.gpg] http://policorp.com.br/repositorio/d12/oem ./
+deb [signed-by=/etc/apt/keyrings/oem-repo-public.gpg] http://policorp.com.br/repositorio/d13/oem ./
 EOF
 
 exit 0
