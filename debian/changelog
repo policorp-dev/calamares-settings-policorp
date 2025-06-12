@@ -1,3 +1,9 @@
+calamares-settings-policorp (12.Polcorp-4) stable; urgency=medium
+
+  * Added in Policorp trixie
+
+ -- Edson Juliano Drosdeck <Edson@policorp.com.br>  Thu, 12 Jun 2025 15:49:50 -0300
+
 calamares-settings-policorp (12.Polcorp-2) stable; urgency=medium
 
   * Atualizado slide
