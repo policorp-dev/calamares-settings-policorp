@@ -18,6 +18,8 @@ Depends: calamares,
          pkexec,
          qml-module-qtquick-window2,
          qml-module-qtquick2,
+	qml-module-qtquick-controls,
+	qml-module-qtquick-layouts,
          ${misc:Depends}
 Provides: calamares-settings
 Description: Policorp theme and settings for the Calamares Installer
