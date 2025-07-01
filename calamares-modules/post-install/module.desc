@@ -2,5 +2,5 @@
 type:       "job"
 name:       "post-install"
 interface:  "process"
-command:    "/usr/sbin/post-install"
+command:    "/usr/share/calamares/helpers/post-install"
 timeout:    600

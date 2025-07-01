@@ -1,8 +1,8 @@
 calamares etc
 calamares-modules/* usr/lib/calamares/modules
-scripts/* usr/sbin
+helpers/* usr/share/calamares/helpers
 *.desktop usr/share/applications
-install-debian usr/bin
+#calamares-install-debian usr/bin
 artwork/install-policorp.png usr/share/pixmaps
 conf/96_calamares-settings-debian.gschema.override usr/share/glib-2.0/schemas
 #conf/calamares-desktop-icon.desktop etc/xdg/autostart

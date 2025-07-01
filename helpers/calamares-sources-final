@@ -1,0 +1,38 @@
+#!/bin/sh
+#
+# Writes the final sources.list file
+#
+
+CHROOT=$(mount | grep proc | grep calamares | awk '{print $3}' | sed -e "s#/proc##g")
+RELEASE="trixie"
+
+cat << EOF > $CHROOT/etc/apt/sources.list
+# See https://wiki.debian.org/SourcesList for more information.
+EOF
+
+cat << EOF > $CHROOT/etc/apt/sources.list.d/debian.sources
+# Modernized from /etc/apt/sources.list
+Types: deb
+URIs: http://deb.debian.org/debian/
+Suites: trixie
+Components: main
+Signed-By: /usr/share/keyrings/debian-archive-keyring.gpg
+EOF
+
+cat << EOF > $CHROOT/etc/apt/sources.list.d/policorp.sources
+Types: deb
+URIs: http://policorp.com.br/repositorio/d13/policorp/
+Suites: ./
+Components: 
+Signed-By: /etc/apt/keyrings/oem-repo-public.gpg
+EOF
+
+cat << EOF > $CHROOT/etc/apt/sources.list.d/oem.sources
+Types: deb
+URIs: http://policorp.com.br/repositorio/d13/oem/
+Suites: ./
+Components: 
+Signed-By: /etc/apt/keyrings/oem-repo-public.gpg
+EOF
+
+exit 0

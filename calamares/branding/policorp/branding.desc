@@ -24,6 +24,6 @@ slideshow:               "show.qml"
 slideshowAPI:            1
 
 style:
-   sidebarBackground:    "#4682B4"
-   sidebarText:          "#FFFFFF"
-   sidebarTextSelect:    "#0068C8"
+   SidebarBackground:    "#4682B4"
+   SidebarText:          "#FFFFFF"
+   SidebarTextSelect:    "#0068C8"
