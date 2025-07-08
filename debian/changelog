@@ -1,3 +1,9 @@
+﻿calamares-settings-policorp (13.0.12-Policorp-5) unstable; urgency=medium
+
+  * Adding new images and logo to the installer
+
+ -- Erick Bonfati <erick.bonfati@policorp.com.br>  Tue, 08 Jul 2025 11:24:56 -0300
+
 calamares-settings-policorp (13.0.12-Policorp-3) unstable; urgency=medium
 
   * Updated to Policorp
