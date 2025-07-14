@@ -2,6 +2,11 @@
 [org.gnome.shell]
 favorite-apps=['install-policorp.desktop', 'firefox.desktop', 'thunderbird.desktop', 'guia-oem.desktop', 'org.gnome.Nautilus.desktop', 'guvcview.desktop', 'org.gnome.Totem.desktop', 'libreoffice-writer.desktop', 'libreoffice-calc.desktop', 'libreoffice-impress.desktop','org.gnome.Settings.desktop']
 
+# disable auto-suspend 
+[org.gnome.settings-daemon.plugins.power]
+sleep-inactive-battery-type='nothing'
+sleep-inactive-ac-type='nothing'
+
 # We don't want the screensaver to enable on the live media while installing
 [org.gnome.desktop.lockdown]
 disable-lock-screen=true

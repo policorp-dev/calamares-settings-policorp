@@ -1,3 +1,9 @@
+calamares-settings-policorp (13.0.12-Policorp-5) unstable; urgency=medium
+
+  * Removed auto-suspend
+
+ -- Edson Juliano Drosdeck <edson@policorp.com.br>  Mon, 14 Jul 2025 17:28:26 +0000
+
 calamares-settings-policorp (13.0.12-Policorp-4) unstable; urgency=medium
 
   * Adding new images and logo to the installer
