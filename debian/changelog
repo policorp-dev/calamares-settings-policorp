@@ -1,9 +1,3 @@
-﻿calamares-settings-policorp (13.0.12-Policorp-6) unstable; urgency=medium
-
-  * Alterando imagem firefox, findUs e contate-nos
-
- -- Erick Bonfati <erick.bonfati@policorp.com.br>  Mon, 04 Aug 2025 14:34:37 -0300
-
 calamares-settings-policorp (13.0.12-Policorp-5) unstable; urgency=medium
 
   * Removed auto-suspend
@@ -15,7 +9,7 @@ calamares-settings-policorp (13.0.12-Policorp-4) unstable; urgency=medium
   * Adding new images and logo to the installer
   * Updaded grub
 
- -- Erick Bonfati <erick.bonfati@policorp.com.br>  Tue, 08 Jul 2025 18:02:59 +0000
+ -- Erick Bontanti <erick.bonfanti@policorp.com.br>  Tue, 08 Jul 2025 18:02:59 +0000
 
 calamares-settings-policorp (13.0.12-Policorp-3) unstable; urgency=medium
 
