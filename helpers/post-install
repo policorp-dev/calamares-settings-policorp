@@ -6,7 +6,3 @@ echo "Running post-install..."
 
 #permissao necessaria para o policorp-welcome
 chmod 777 $CHROOT/opt
-
-chroot $CHROOT  dpkg -i /var/local/grub-efi-amd64-signed_1+2.Policorp.12+9_amd64.deb 
-chroot $CHROOT 	dpkg -i /var/local/shim-signed_1.Policorp.44-1+15.8-1_amd64.deb
-chroot $CHROOT  dpkg -i /var/local/shim-signed-common_1.Policorp.44-1+15.8-1_all.deb
