@@ -1,6 +1,6 @@
 # Launcher icons
 [org.gnome.shell]
-favorite-apps=['install-policorp.desktop', 'firefox.desktop', 'thunderbird.desktop', 'guia-oem.desktop', 'org.gnome.Nautilus.desktop', 'guvcview.desktop', 'org.gnome.Totem.desktop', 'libreoffice-writer.desktop', 'libreoffice-calc.desktop', 'libreoffice-impress.desktop','org.gnome.Settings.desktop']
+favorite-apps=['install-policorp.desktop', 'firefox.desktop', 'thunderbird.desktop', 'guia-oem.desktop', 'org.gnome.Nautilus.desktop', 'org.gnome.Snapshot.desktop', 'org.gnome.Totem.desktop', 'libreoffice-writer.desktop', 'libreoffice-calc.desktop', 'libreoffice-impress.desktop','org.gnome.Settings.desktop']
 
 # disable auto-suspend 
 [org.gnome.settings-daemon.plugins.power]
