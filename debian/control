@@ -5,7 +5,6 @@ Maintainer: Edson Juliano Drosdeck <edson@policorp.com.br>
 Build-Depends: debhelper-compat (= 13), libglib2.0-bin
 Standards-Version: 4.6.2
 Rules-Requires-Root: no
-Homepage: https://salsa.debian.org/live-team/calamares-settings-debian
 
 Package: calamares-settings-policorp
 Architecture: all
