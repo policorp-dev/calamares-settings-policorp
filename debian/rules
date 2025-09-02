@@ -2,3 +2,12 @@
 
 %:
 	dh $@
+override_dh_auto_build:
+	# Compila traduções do branding Policorp
+	for ts in calamares/branding/policorp/lang/*.ts; do \
+		qm=$$(dirname $$ts)/$$(basename $$ts .ts).qm; \
+		lrelease $$ts -qm $$qm; \
+	done
+	# Continua com build normal
+	dh_auto_build
+
