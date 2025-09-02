@@ -12,19 +12,22 @@ mkdir -p $DESKTOP
 
 # Among the Debian desktop environments, LXDE is the only one
 # that behaves completely different.
-if [ -f /usr/bin/lxsession ]; then
-    echo "[Desktop Entry]" > $DESKTOP/calamares-install-debian.desktop
-    echo "Type=Link" >> $DESKTOP/calamares-install-debian.desktop
-    echo "Name=Install Debian" >> $DESKTOP/calamares-install-debian.desktop
-    echo "Icon=install-debian" >> $DESKTOP/calamares-install-debian.desktop
-    echo "URL=/usr/share/applications/calamares-install-debian.desktop" \
-          >> $DESKTOP/calamares-install-debian.desktop
-else
-    cp /usr/share/applications/calamares-install-debian.desktop $DESKTOP
+#if [ -f /usr/bin/lxsession ]; then
+#    echo "[Desktop Entry]" > $DESKTOP/calamares-install-debian.desktop
+#    echo "Type=Link" >> $DESKTOP/calamares-install-debian.desktop
+#    echo "Name=Install Debian" >> $DESKTOP/calamares-install-debian.desktop
+#    echo "Icon=install-debian" >> $DESKTOP/calamares-install-debian.desktop
+#    echo "URL=/usr/share/applications/calamares-install-debian.desktop" \
+ #         >> $DESKTOP/calamares-install-debian.desktop
+#else
+    cp /usr/share/applications/install-policorp.desktop $DESKTOP
     # Xfce needs this executable otherwise it complains, everything
     # else doesn't seem to care either way.
-    chmod +x $DESKTOP/calamares-install-debian.desktop
-fi
+    chmod +x $DESKTOP/install-policorp.desktop
+     gio set --type=string ~/Desktop/install-policorp.desktop \
+        metadata::trusted true
+
+#fi
 
 # Set desktop launcher as trusted under Xfce (See: #1037299)
 if [ "$XDG_CURRENT_DESKTOP" = "XFCE" ]; then
