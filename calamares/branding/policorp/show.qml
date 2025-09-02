@@ -11,266 +11,161 @@ Presentation
         repeat: true
         onTriggered: presentation.goToNextSlide()
     }
-    Slide {
-        Image {
-            anchors.centerIn: parent
-            id: image1
-            x:0
-            y:0
-            width: 1010
-            height: 585
-            fillMode: Image.PreserveAspectFit
-            smooth: true
-            source: "Help.png"
-        }
-    }
-    Slide {
-        Image {
-            anchors.centerIn: parent
-            id: image2
-            x: 0
-            y: 0
-            width: 1010
-            height: 585
-            fillMode: Image.PreserveAspectFit
-            smooth: true
-            source: "Accessories.png"
-        }
-    }
-    Slide {
-        Image {
-            anchors.centerIn: parent
-            id: image3
-            x: 0
-            y: 0
-            width: 1010
-            height: 585
-            fillMode: Image.PreserveAspectFit
-            smooth: true
-            source: "Office.png"
-        }
-    }
-    Slide {
-        Image {
-            anchors.centerIn: parent
-            id: image4
-            x: 0
-            y: 0
-            width: 1010
-            height: 585
-            fillMode: Image.PreserveAspectFit
-            smooth: true
-            source: "Firefox.png"
-        }
-    }
-    Slide {
-        Image {
-            anchors.centerIn: parent
-            id: image5
-            x: 0
-            y: 0
-            width: 1010
-            height: 585
-            fillMode: Image.PreserveAspectFit
-            smooth: true
-            source: "NewLook.png"
-        }
-    }
-    Slide {
-        Image {
-            anchors.centerIn: parent
-            id: image6
-            x: 0
-            y: 0
-            width: 1010
-            height: 585
-            fillMode: Image.PreserveAspectFit
-            smooth: true
-            source: "TweakIt.png"
-        }
 
-    }
+    // Slide 1
     Slide {
         Image {
             anchors.centerIn: parent
-            id: image7
-            x: 0
-            y: 0
-            width: 1010
-            height: 585
-            fillMode: Image.PreserveAspectFit
-            smooth: true
-            source: "Support.png"
-        }
-    }
-    Slide {
-        Image {
-            anchors.centerIn: parent
-            id: image8
-            x: 0
-            y: 0
-            width: 1010
-            height: 585
-            fillMode: Image.PreserveAspectFit
-            smooth: true
-            source: "OEM.png"
-        }
-    }
-    Slide {
-        Image {
-            anchors.centerIn: parent
-            id: image9
-            x: 0
-            y: 0
-            width: 1010
-            height: 585
-            fillMode: Image.PreserveAspectFit
-            smooth: true
-            source: "GsConnect.png"
-        }
-    }
-Slide {
-        Image {
-            anchors.centerIn: parent
-            id: image10
-            x: 0
-            y: 0
-            width: 1010
-            height: 585
-            fillMode: Image.PreserveAspectFit
-            smooth: true
             source: "FindUs.png"
-        }
-    }
-Slide {
-        Image {
-            anchors.centerIn: parent
-            id: image11
-            x: 0
-            y: 0
-            width: 1010
-            height: 585
+            width: 810; height: 485
             fillMode: Image.PreserveAspectFit
             smooth: true
-            source: "Media6.png"
         }
-    }
-Slide {
-        Image {
-            anchors.centerIn: parent
-            id: image12
-            x: 0
-            y: 0
-            width: 1010
-            height: 585
-            fillMode: Image.PreserveAspectFit
-            smooth: true
-            source: "Media3.png"
-        }
-    }
-Slide {
-        Image {
-            anchors.centerIn: parent
-            id: image13
-            x: 0
-            y: 0
-            width: 1010
-            height: 585
-            fillMode: Image.PreserveAspectFit
-            smooth: true
-            source: "Media1.png"
-        }
-    }
-Slide {
-        Image {
-            anchors.centerIn: parent
-            id: image14
-            x: 0
-            y: 0
-            width: 1010
-            height: 585
-            fillMode: Image.PreserveAspectFit
-            smooth: true
-            source: "Media4.png"
-        }
-    }
-Slide {
-        Image {
-            anchors.centerIn: parent
-            id: image15
-            x: 0
-            y: 0
-            width: 1010
-            height: 585
-            fillMode: Image.PreserveAspectFit
-            smooth: true
-            source: "Media5.png"
-        }
-    }
-Slide {
-        Image {
-            anchors.centerIn: parent
-            id: image16
-            x: 0
-            y: 0
-            width: 1010
-            height: 585
-            fillMode: Image.PreserveAspectFit
-            smooth: true
-            source: "Media2.png"
-        }
-    }
-Slide {
-        Image {
-            anchors.centerIn: parent
-            id: image17
-            x: 0
-            y: 0
-            width: 1010
-            height: 585
-            fillMode: Image.PreserveAspectFit
-            smooth: true
-            source: "Media7.png"
-        }
-    }
-Slide {
-        Image {
-            anchors.centerIn: parent
-            id: image18
-            x: 0
-            y: 0
-            width: 1010
-            height: 585
-            fillMode: Image.PreserveAspectFit
-            smooth: true
-            source: "Media8.png"
-        }
-    }
-Slide {
-        Image {
-            anchors.centerIn: parent
-            id: image19
-            x: 0
-            y: 0
-            width: 1010
-            height: 585
-            fillMode: Image.PreserveAspectFit
-            smooth: true
-            source: "Media9.png"
-        }
-    }
-Slide {
-        Image {
-            anchors.centerIn: parent
-            id: image20
-            x: 0
-            y: 0
-            width: 1010
-            height: 585
-            fillMode: Image.PreserveAspectFit
-            smooth: true
-            source: "Media.png"
+        Column {
+            anchors.bottom: parent.bottom
+            anchors.horizontalCenter: parent.horizontalCenter
+            spacing: 5
+            Text {
+                font.pixelSize: 28
+                color: "white"
+                text: qsTr("Welcome to the installer")
+            }
+            Text {
+                font.pixelSize: 20
+                color: "white"
+                text: qsTr("We will guide you step by step during the installation.")
+            }
         }
     }
 
+    // Slide 2
+    Slide {
+        Image {
+            anchors.centerIn: parent
+            source: "NewLook.png"
+            width: 810; height: 485
+            fillMode: Image.PreserveAspectFit
+            smooth: true
+        }
+        Column {
+            anchors.bottom: parent.bottom
+            anchors.horizontalCenter: parent.horizontalCenter
+            spacing: 5
+            Text {
+                font.pixelSize: 28
+                color: "white"
+                text: qsTr("A new look")
+            }
+            Text {
+                font.pixelSize: 20
+                color: "white"
+                text: qsTr("A modern and easy-to-use interface.")
+            }
+        }
+    }
+
+    // Slide 3
+    Slide {
+        Image {
+            anchors.centerIn: parent
+            source: "Accessories.png"
+            width: 810; height: 485
+            fillMode: Image.PreserveAspectFit
+            smooth: true
+        }
+        Column {
+            anchors.bottom: parent.bottom
+            anchors.horizontalCenter: parent.horizontalCenter
+            spacing: 5
+            Text {
+                font.pixelSize: 28
+                color: "white"
+                text: qsTr("Useful tools")
+            }
+            Text {
+                font.pixelSize: 20
+                color: "white"
+                text: qsTr("Several applications ready for your daily tasks.")
+            }
+        }
+    }
+
+    // Slide 4
+    Slide {
+        Image {
+            anchors.centerIn: parent
+            source: "TweakIt.png"
+            width: 810; height: 485
+            fillMode: Image.PreserveAspectFit
+            smooth: true
+        }
+        Column {
+            anchors.bottom: parent.bottom
+            anchors.horizontalCenter: parent.horizontalCenter
+            spacing: 5
+            Text {
+                font.pixelSize: 28
+                color: "white"
+                text: qsTr("Customize your system")
+            }
+            Text {
+                font.pixelSize: 20
+                color: "white"
+                text: qsTr("Easily adjust themes, icons, and preferences.")
+            }
+        }
+    }
+
+    // Slide 5
+    Slide {
+        Image {
+            anchors.centerIn: parent
+            source: "Media.png"
+            width: 810; height: 485
+            fillMode: Image.PreserveAspectFit
+            smooth: true
+        }
+        Column {
+            anchors.bottom: parent.bottom
+            anchors.horizontalCenter: parent.horizontalCenter
+            spacing: 5
+            Text {
+                font.pixelSize: 28
+                color: "white"
+                text: qsTr("Guaranteed entertainment")
+            }
+            Text {
+                font.pixelSize: 20
+                color: "white"
+                text: qsTr("Watch videos, listen to music, and browse smoothly.")
+            }
+        }
+    }
+
+    // Slide 6
+    Slide {
+        Image {
+            anchors.centerIn: parent
+            source: "Firefox.png"
+            width: 810; height: 485
+            fillMode: Image.PreserveAspectFit
+            smooth: true
+        }
+        Column {
+            anchors.bottom: parent.bottom
+            anchors.horizontalCenter: parent.horizontalCenter
+            spacing: 5
+            Text {
+                font.pixelSize: 28
+                color: "white"
+                text: qsTr("Fast browsing")
+            }
+            Text {
+                font.pixelSize: 20
+                color: "white"
+                text: qsTr("Access the web with security and performance.")
+            }
+        }
+    }
 }
+
