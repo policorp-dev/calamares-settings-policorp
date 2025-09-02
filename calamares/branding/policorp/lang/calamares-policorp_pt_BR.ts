@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!DOCTYPE TS>
-<TS version="2.1" language="br_FR">
+<TS version="2.1" language="pt_BR">
 <context>
     <name>show</name>
     <message>
@@ -10,7 +10,7 @@
     </message>
     <message>
         <location filename="../show.qml" line="36"/>
-        <source>We will guide you step by step during the installationi.</source>
+        <source>We will guide you step by step during the installation.</source>
         <translation>Vamos guiá-lo passo a passo durante a instalação</translation>
     </message>
     <message>
@@ -41,7 +41,7 @@
     <message>
         <location filename="../show.qml" line="114"/>
         <source>Easily adjust themes, icons, and preferences.</source>
-        <translation>Ajuste temas, ícones e preferências facilmente.</translation>
+        <translation>Ajuste temas, ícones e preferências facilmente</translation>
     </message>
     <message>
         <location filename="../show.qml" line="135"/>
@@ -56,7 +56,7 @@
     <message>
         <location filename="../show.qml" line="161"/>
         <source>Fast browsing</source>
-        <translation></translation>
+        <translation>Navegação rápida</translation>
     </message>
     <message>
         <location filename="../show.qml" line="166"/>
