@@ -2,9 +2,11 @@
 Type=Application
 Version=1.0
 Name=Install Policorp
+Name[pt_BR]=Instalar Policorp
 GenericName=Calamares Installer
 Exec=sudo -E calamares -D6
 Comment=Calamares — Installer for Policorp Live
+Comment[pt_BR]=Calamares — Instalador para Policorp Live
 Keywords=calamares;system;install;policorp;installer
 Icon=/usr/share/pixmaps/install-policorp.png
 Terminal=false
