@@ -13,7 +13,7 @@ Presentation
     }   
 
     Slide {
-        Image { anchors.centerIn: parent; source: "Help.png"; width: 810; height: 485; fillMode: Image.PreserveAspectFit; smooth: true }
+        Image { anchors.centerIn: parent; source: "Media.png"; width: 810; height: 485; fillMode: Image.PreserveAspectFit; smooth: true }
         Column { anchors.top: parent.top; anchors.left: parent.left; anchors.topMargin: 340; anchors.leftMargin: 430; width: 200; spacing: 10
             Text { font.pixelSize: 28; color: "white"; width: 200; wrapMode: Text.WordWrap; horizontalAlignment: Text.AlignHCenter; text: qsTr("All Set to Get Started!") }
 
@@ -101,8 +101,6 @@ Presentation
         }
     }    
   
-    
-    // Slides Media.png até Media9.png
     Slide {
         Image { anchors.centerIn: parent; source: "Media.png"; width: 810; height: 485; fillMode: Image.PreserveAspectFit; smooth: true }
         Column { anchors.top: parent.top; anchors.left: parent.left; anchors.topMargin: 340; anchors.leftMargin: 430; width: 200; spacing: 10
