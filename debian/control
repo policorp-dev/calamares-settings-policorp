@@ -2,7 +2,7 @@ Source: calamares-settings-policorp
 Section: utils
 Priority: optional
 Maintainer: Edson Juliano Drosdeck <edson@policorp.com.br>
-Build-Depends: debhelper-compat (= 13), libglib2.0-bin
+Build-Depends: debhelper-compat (= 13), libglib2.0-bin, qttools5-dev-tools, qtchooser 
 Standards-Version: 4.6.2
 Rules-Requires-Root: no
 
