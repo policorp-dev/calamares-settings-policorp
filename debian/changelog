@@ -1,3 +1,9 @@
+calamares-settings-policorp (13.0.12-Policorp-10) stable; urgency=medium
+
+  * Add correcao icone de instalacao no desktop
+
+ -- Edson Juliano Drosdeck <edson@policorp.com.br>  Mon, 29 Sep 2025 15:54:57 -0400
+
 calamares-settings-policorp (13.0.12-Policorp-9) unstable; urgency=medium
 
   * Added translation
