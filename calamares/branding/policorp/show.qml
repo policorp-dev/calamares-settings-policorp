@@ -98,7 +98,7 @@ Presentation {
                     x: 10
                     wrapMode: Text.WordWrap
                     horizontalAlignment: Text.AlignHCenter
-                    text: qsTr("Install all the applications you need with Policorp’s trusted support.")
+                    text: qsTr("Install all the applications you need with Policorp's trusted support.")
                 }
             }
         }
@@ -558,7 +558,7 @@ Presentation {
                     x: 10
                     wrapMode: Text.WordWrap
                     horizontalAlignment: Text.AlignHCenter
-                    text: qsTr("Install all the applications you need with Policorp’s trusted support.")
+                    text: qsTr("Install all the applications you need with Policorp's trusted support.")
                 }
             }
         }
