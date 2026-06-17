@@ -1,3 +1,9 @@
+calamares-settings-policorp (13.2-Policorp-2) stable; urgency=medium
+
+  * Alterar fillmode de imagens do slide
+
+ -- Vinicius Neves <vinicius.neves@policorp.com.br>  Fri, 12 Jun 2026 09:21:05 -0400
+
 calamares-settings-policorp (13.2-Policorp-1) stable; urgency=medium
 
   * Atualizar com imagens do Policorp Linux 13.2
