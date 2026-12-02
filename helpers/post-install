@@ -4,5 +4,5 @@ CHROOT=$(mount | grep proc | grep calamares | awk '{print $3}' | sed -e "s#/proc
 
 echo "Running post-install..."
 
-#permissao necessaria para o policorp-welcome
-chmod 777 $CHROOT/opt
+#removendo config  criado pelo live-build
+rm -f $CHROOT/etc/apt/apt.conf.d/00secure
