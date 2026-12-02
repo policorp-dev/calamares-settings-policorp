@@ -1,3 +1,10 @@
+calamares-settings-policorp (13.2-Policorp-3) stable; urgency=medium
+
+  * Removido chmod  e adicionado rm para remover 00secure criado pelo
+    live-build
+
+ -- Vinicius Neves <vinicius.neves@policorp.com.br>  Mon, 27 Jul 2026 11:15:49 -0300
+
 calamares-settings-policorp (13.2-Policorp-2) stable; urgency=medium
 
   * Alterar fillmode de imagens do slide
